@@ -448,6 +448,7 @@ Language models as world models — probing emergent representations and enablin
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------------|----------|
+| Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | [2610.32177](https://arxiv.org/abs/2610.32177) | [GitHub](https://github.com/neuroailab/psi-0.6) | 2026 | arXiv | Spatial reasoning, multimodal prediction |
 | WebWorld: A Large-Scale World Model for Web Agent Training | [2602.14721](https://arxiv.org/abs/2602.14721) | [GitHub](https://github.com/QwenLM/WebWorld) | 2026 | arXiv | Web Agent, Large-Scale WM |
 | Semantic World Models | [2510.19818](https://arxiv.org/abs/2510.19818) | [Website](https://weirdlabuw.github.io/swm) | 2025 | arXiv | VLM-as-WM, Language Output |
 | DyMo: World Modelling Improves Language Model Agents | [2506.02918](https://arxiv.org/abs/2506.02918) | / | 2025 | arXiv | Dynamics Modelling, LLM Agent |
