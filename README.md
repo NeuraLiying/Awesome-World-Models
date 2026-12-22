@@ -593,6 +593,7 @@ World models with explicit physics understanding, simulation, and grounding.
 
 | Title | arXiv | GitHub | Year | Venue | Keywords |
 |-------|-------|--------|------|-------------|----------|
+| Zero-shot World Models Are Developmentally Efficient Learners | [2604.10333](https://arxiv.org/abs/2604.10333) | [GitHub](https://github.com/awwkl/ZWM) | 2026 | arXiv | Zero-shot inference, intuitive physics |
 | Interpreting Physics in Video World Models | [2602.07050](https://arxiv.org/abs/2602.07050) | / | 2026 | arXiv | Distributed Repr., Probing |
 | PIN-WM: Learning Physics-INformed World Models for Non-Prehensile Manipulation | [2504.16693](https://arxiv.org/abs/2504.16693) | [Website](https://pinwm.github.io) | 2025 | arXiv | Differentiable Physics |
 | Four Principles for Physically Interpretable World Models | [2503.02143](https://arxiv.org/abs/2503.02143) | [GitHub](https://github.com/trustworthy-engineered-autonomy-lab/piwm-principles) | 2025 | arXiv | Design Principles, Symbolic |
